@@ -14,9 +14,9 @@ message = input("Enter a message to send: ")
 
 # First message
 # The length in the header is the length of the BYTES, not of the text
-massage1 = (message + "1").encode("utf-8")
-header1 = struct.pack(HEADER_FORMAT, MESSAGE_TYPE_TEXT, len(massage1))
-client_socket.sendall(header1 + massage1)
+message1 = (message + "1").encode("utf-8")
+header1 = struct.pack(HEADER_FORMAT, MESSAGE_TYPE_TEXT, len(message1))
+client_socket.sendall(header1 + message1)
 
 # Second message
 message2 = (message + "2").encode("utf-8")
